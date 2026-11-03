@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace TestUverse.Gacha
+namespace Tetsuverse.Gacha
 {
     public enum Rarity
     {
