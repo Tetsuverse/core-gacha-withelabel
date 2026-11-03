@@ -1,0 +1,11 @@
+{
+    "name": "com.testuverse.gachawhitelabel",
+    "version": "1.0.0",
+    "displayName": "Gacha & PvP White Label Core",
+    "description": "Motor genérico para jogos Gacha, inventário, economia e suporte a sistemas determinísticos.",
+    "unity": "2022.3",
+    "author": {
+      "name": "TestUverse"
+    }
+  }
+  
