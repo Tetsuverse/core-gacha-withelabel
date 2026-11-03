@@ -19,7 +19,7 @@ From a `manifest.json` dependency, point at the folder that contains `package.js
 ```json
 {
   "dependencies": {
-    "com.tetsuverse.gachawhitelabel": "file:../core-gacha-withelabel"
+    "com.tetsuverse.gachawhitelabel": "file:../core-gacha-whitelabel"
   }
 }
 ```
