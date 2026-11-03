@@ -2,7 +2,7 @@
     "name": "com.tetsuverse.gachawhitelabel",
     "version": "1.0.0",
     "displayName": "Gacha & PvP White Label Core",
-    "description": "Motor genérico para jogos Gacha, inventário, economia e suporte a sistemas determinísticos.",
+    "description": "Generic engine for Gacha games, inventory, economy, and support for deterministic systems.",
     "unity": "2022.3",
     "author": {
       "name": "Tetsuverse"
