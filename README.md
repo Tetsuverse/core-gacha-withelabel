@@ -278,4 +278,10 @@ Not included:
 - Unity `MonoBehaviour` or `ScriptableObject` wrappers.
 - Serialization of `attributes` or of the manager dictionaries.
 
+## Engineering Decisions & Validation
+
+- **Decoupled Architecture:** Zero dependency on Unity's `MonoBehaviour` in the core runtime, enabling deterministic unit testing, clean state snapshots for Rollback Netcode, and cross-platform cloud persistence (JSON serialization).
+- **AI-Assisted Workflow (Cursor):** Built iteratively using AI pair programming to scaffold data structures, weighted RNG rolls, and binary network buffers, followed by strict manual architectural refactoring (assembly definitions, checked arithmetic contexts, and interface segregation).
+
+
 Game code owns banners, currencies, starting grants, saving, and everything drawn on screen.
